@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeskButton</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">home-laptop</p>
+        <h1>DeskButton</h1>
+        <p class="subtitle">Нажми кнопку — получи следующее действие. Теперь с миссиями и историей.</p>
+      </div>
+      <div class="top-actions">
+        <button class="status-btn" onclick="loadHistory()">История</button>
+        <button class="status-btn" onclick="loadStatus()">Статус</button>
+      </div>
+    </section>
+
+    <section class="grid">
+      <button onclick="getAction('bored')">🎲 Мне скучно</button>
+      <button onclick="getAction('tired')">😴 Я устал</button>
+      <button onclick="getAction('ten')">⏱ Задача на 10 минут</button>
+      <button onclick="getAction('work')">🧠 Рабочий режим</button>
+      <button onclick="getAction('chill')">🎬 Чилл режим</button>
+      <button onclick="getAction('evening')">🌙 Вечерний ритуал</button>
+    </section>
+
+    <section class="grid small">
+      <button onclick="wake('pc')">⚡ Включить PC</button>
+      <button onclick="wake('notebook')">💻 Включить notebook</button>
+    </section>
+
+    <section class="card" id="result">
+      <p class="muted">Здесь появится действие.</p>
+    </section>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
